@@ -1,10 +1,10 @@
 
 $ErrorActionPreference = 'Stop';
 $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$url = 'https://github.com/open-telemetry/opentelemetry-collector-releases/releases/download/v0.165.0/otelcol-contrib_0.165.0_windows_x86.msi'
-$checksum = 'f90a188a58a5f5dd75f9bf301bd3e73075791155ea8c36335f40cdc4f75e43ec'
-$url64 = 'https://github.com/open-telemetry/opentelemetry-collector-releases/releases/download/v0.165.0/otelcol-contrib_0.165.0_windows_x64.msi'
-$checksum64 = '55b4856c936c8880dbc226a303ad2c4d622e4fa63dcceb1b8164c1ab5f05f1c1'
+$url = 'https://github.com/open-telemetry/opentelemetry-collector-releases/releases/download/v0.166.0/otelcol-contrib_0.166.0_windows_x86.msi'
+$checksum = '42f58de58b7c3d8556e0a4d66cf199074f2cee25da42dcda4ddd68694d97e6b6'
+$url64 = 'https://github.com/open-telemetry/opentelemetry-collector-releases/releases/download/v0.166.0/otelcol-contrib_0.166.0_windows_x64.msi'
+$checksum64 = 'd48fc75dffb56ff5b2f9e10bc4581f5a249074201120d90f974e241ff5387874'
 
 $packageArgs = @{
   packageName    = $env:ChocolateyPackageName
